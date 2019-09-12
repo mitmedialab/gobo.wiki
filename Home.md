@@ -48,10 +48,19 @@ For reference, they are:
 
 **Tech Perspectives**
 
-| Name | Link | Level |
-|------|------|-------|
-|      |      |       |
-|      |      |       |
-|      |      |       |
-
+| Name                     | Link                                | Level |
+|--------------------------|-------------------------------------|-------|
+| Tech Workers Coalition   | https://twitter.com/techworkersco   | 0     |
+| Data & Society           | https://twitter.com/datasociety     | 0     |
+| Data for Black Lives     | https://twitter.com/Data4BlackLives | 0     |
+| Joy Buolamwini           | https://twitter.com/jovialjoy       | 0     |
+| Lilly Irani              | https://twitter.com/gleemie         | 0     |
+| Kate Crawford            | https://twitter.com/katecrawford    | 0     |
+| Safiya Noble             | https://twitter.com/safiyanoble     | 0     |
+| Danah Boyd               | https://twitter.com/zephoria        | 0     |
+| Forbes Tech              | https://twitter.com/ForbesTech      | 1     |
+| Wall Street Journal Tech | https://twitter.com/WSJTech         | 1     |
+| NBC News Tech            | https://twitter.com/NBCNewsTech     | 1     |
+| Bloomberg Technology     | https://twitter.com/technology      | 1     |
+| Reuters Tech News        | https://twitter.com/ReutersTech     | 1     |
 
