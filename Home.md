@@ -120,10 +120,14 @@ flask add_additive_rule_link --rule-id 3 --source "twitter" --level 0 --link "ht
 
 ## Sharing a Rule
 
-Share specific:
+Custom rules can be visible to either individuals or to all users of the system.
+
+Example of sharing a custom rule to a specific user using `share_rule_to_user`:
 ```
 flask share_rule_to_user --user-id 3 --rule-id 4
 ```
 
-Share with all:
-TBD
+Example of sharing a custom rule to all users using `share_rule_all_users`:
+```
+flask share_rule_all_users --rule-id 2 --enabled True
+```
