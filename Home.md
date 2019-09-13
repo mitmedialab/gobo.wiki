@@ -4,4 +4,5 @@ Documentation TODOs:
 * ~~Diagram of data models~~
 * System/Architecture diagram
 * ~~Adding keyword and additive rules (maybe commands in general)~~
-* Tech Issues: ESLint, Mastodon for additive rules
+* Tech Issues: ESLint, Mastodon for additive rules, config
+* Update README
