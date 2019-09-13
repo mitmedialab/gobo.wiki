@@ -1,12 +1,10 @@
-# Custom Rules
-
 Gobo includes built-in rules (e.g. virality, gender) and custom rules that can be configured. These custom rules include:
 * Keyword rules: Excluded content that contains any of the keywords
 * Additive rules: Includes content from accounts users don't follow already
 
 After creating a custom rule, it is not visible to any users until shared. Content will not appear until fetched.
 
-## Keyword Rules
+# Keyword Rules
 
 New keyword rules can be created using the flask CLI, `flask create_keyword_rule`. Run that command without parameters for details.
 
@@ -15,7 +13,7 @@ An example of creating a keyword rule is as follows:
 flask create_keyword_rule --creator-id 0 --creator-display-name "Gobo" --title "2020 US Election News" --description "Political news can be overwhelming! This hides anything about candidates running for the US 2020 Presidential election." --exclude-terms "Cory Booker, Pete Buttigieg, Julian Castro, John Delaney, Tulsi Gabbard, Kirsten Gillibrand, Kamala Harris, John Hickenlooper, Jay Inslee, Amy Klobuchar, Wayne Messam, Beto O'Rourke, Bernie Sanders, Elizabeth Warren, Bill Weld, Marianne Williamson, Andrew Yang, Donald Trump, President Trump, 2020 Election, 2020 Presidential, 2020 Dems"
 ```
 
-## Additive Rules
+# Additive Rules
 
 New additive rules can be created using the flask CLI, `flask create_additive_rule`. Run that command without parameters for details.
 
@@ -23,7 +21,7 @@ Once the rule is created, accounts to present content from can be linked to the 
 
 Gobo has two additive rules: Politics and Tech Perspectives. For examples of how to set them up, see below.
 
-### Politics
+## Politics
 
 **Example of `create_additive_rule`**
 
@@ -70,7 +68,7 @@ flask add_additive_rule_link --rule-id 4 --source 'twitter' --level 1 --link 'ht
 | NY Post               | https://www.facebook.com/NYPost/                 | https://twitter.com/nypost          | http://www.nypost.com            | 2     |
 | The Political Insider | https://www.facebook.com/thepoliticalinsider     | https://twitter.com/TPInsidr        | http://thepoliticalinsider.com   | 2     |
 
-### Tech Perspectives
+## Tech Perspectives
 
 **Example of `create_additive_rule`**
 
@@ -110,7 +108,7 @@ flask add_additive_rule_link --rule-id 3 --source "twitter" --level 0 --link "ht
 | Uber                     | https://twitter.com/Uber            | 2     |
 | Lyft                     | https://twitter.com/lyft            | 2     |
 
-## Sharing a Rule
+# Sharing a Rule
 
 Custom rules can be visible to either individuals or to all users of the system.
 
