@@ -29,16 +29,21 @@ New additive rules can be created using the flask CLI, `flask create_additive_ru
 
 Once the rule is created, accounts to present content from can be linked to the rule. Run `flask add_additive_rule_link` without parameters for more information.
 
-Gobo has two additive rules: Politics and Tech Perspectives.
+Gobo has two additive rules: Politics and Tech Perspectives. For examples of how to set them up, see below.
 
-TODO: include tech perspectives and politics rule examples
+### Politics
+
+**Example of `create_additive_rule`**
+
 ```
-flask create_additive_rule --creator-id 0 --creator-display-name "Gobo" --title "Tech Perspectives" --description "Explore the Internet's love-hate relationship with tech." --level-names "Tech Critics,Tech Journalists,Tech Companies" --shareable False --long-description "We figured as Gobo users, you might be interested in the latest tech news. But how is tech being talked about by different people? We believe that tech is political, so we curated a list of source with different perspectives on tech. Gobo lets you add posts from these accounts to your feed, so you can explore the range of opinions on the latest tech news."
+flask create_additive_rule --creator-id 7257 --creator-display-name "Media Cloud" --title "Politics" --description "See stories matching or challenging your political perspective." --level-names "Left,Center,Right" --shareable False --long-description 'Worried about your "echo chamber"? Gobo lets you add posts from political perspectives that might be different from your own. We curated a list of popular U.S. news sources from the left, center, and right, so you can explore a range of positions on U.S. politics.' --link "https://mediacloud.org/"
 ```
 
-For reference, they are:
+**Example of `add_additive_rule_link`**
 
-**Politics**
+```
+flask add_additive_rule_link --rule-id 4 --source 'twitter' --level 1 --link 'https://twitter.com/usatoday' --name 'USA Today' --display-uri 'http://usatoday.com/'
+```
 
 | Name | Link | Level |
 |------|------|-------|
@@ -46,7 +51,21 @@ For reference, they are:
 |      |      |       |
 |      |      |       |
 
-**Tech Perspectives**
+### Tech Perspectives
+
+**Example of `create_additive_rule`**
+
+```
+flask create_additive_rule --creator-id 0 --creator-display-name "Gobo" --title "Tech Perspectives" --description "Explore the Internet's love-hate relationship with tech." --level-names "Tech Critics,Tech Journalists,Tech Companies" --shareable False --long-description "We figured as Gobo users, you might be interested in the latest tech news. But how is tech being talked about by different people? We believe that tech is political, so we curated a list of source with different perspectives on tech. Gobo lets you add posts from these accounts to your feed, so you can explore the range of opinions on the latest tech news."
+```
+
+**Example of `add_additive_rule_link`**
+
+```
+flask add_additive_rule_link --rule-id 3 --source "twitter" --level 0 --link "https://twitter.com/techworkersco" --name "Tech Workers Coalition"
+```
+
+**List of Accounts**
 
 | Name                     | Link                                | Level |
 |--------------------------|-------------------------------------|-------|
@@ -63,4 +82,21 @@ For reference, they are:
 | NBC News Tech            | https://twitter.com/NBCNewsTech     | 1     |
 | Bloomberg Technology     | https://twitter.com/technology      | 1     |
 | Reuters Tech News        | https://twitter.com/ReutersTech     | 1     |
+| Google                   | https://twitter.com/Google          | 2     |
+| Facebook                 | https://twitter.com/facebook        | 2     |
+| Microsoft                | https://twitter.com/Microsoft       | 2     |
+| Apple                    | https://twitter.com/Apple           | 2     |
+| Amazon                   | https://twitter.com/amazon          | 2     |
+| Twitter                  | https://twitter.com/Twitter         | 2     |
+| Uber                     | https://twitter.com/Uber            | 2     |
+| Lyft                     | https://twitter.com/lyft            | 2     |
 
+## Sharing a Rule
+
+Share specific:
+```
+flask share_rule_to_user --user-id 3 --rule-id 4
+```
+
+Share with all:
+TBD
