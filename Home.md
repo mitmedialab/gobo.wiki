@@ -11,4 +11,5 @@ Welcome to the technical Guide to Gobo. You'll find information about how to set
 * System/Architecture diagram
 * ~~Adding keyword and additive rules (maybe commands in general)~~
 * Tech Issues: ESLint, Mastodon for additive rules, config
+* How to: add/update icons
 * Update README
