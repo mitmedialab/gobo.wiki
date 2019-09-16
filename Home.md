@@ -6,7 +6,7 @@ Welcome to the technical Guide to Gobo. You'll find information about how to set
 
 # Documentation TODOs:
 * ~~Diagram of data models~~
-* Add `post_associations_table` to data model diagram
+* ~~Add `post_associations_table` to data model diagram~~
 * System/Architecture diagram
 * ~~Adding keyword and additive rules (maybe commands in general)~~
 * Tech Issues: ESLint, Mastodon for additive rules, config
