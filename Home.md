@@ -1,6 +1,7 @@
 Welcome to the technical Guide to Gobo. You'll find information about how to set up your own instance of Gobo and learn about how to make changes and share them back with us.
 
 # Where to Start
+* [[Architecture|Architecture]]
 * [[Data Models|Data-Models]]
 * [[Custom Rules|Custom-Rules]]
 
