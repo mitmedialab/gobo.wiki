@@ -20,7 +20,7 @@ The following table describes some of the core components.
 | Directory   | Description                                                                                                          |
 |-------------|----------------------------------------------------------------------------------------------------------------------|
 | `actions`     | Redux action creators.                                                                                               |
-| `components`  | React components. `App` is the highest-level component. Generally, `css`\`scss` is included alongside the component. |
+| `components`  | React components. `App` is the highest-level component. Generally, `css`\\`scss` is included alongside the component. |
 | `middlewares` | Redux middlewares. Currently, the only middleware is for tracking. It is registered in `client/app/store.js`         |
 | `reducers`    | Redux Reducers.                                                                                                      |
 
