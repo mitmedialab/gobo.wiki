@@ -1,6 +1,6 @@
-# System
+# Web Application
 
-The system can be divided into two parts:
+The application can be divided into two parts:
 
 * Backend Server: Built using python, flask, and provides APIs for the frontend. Code can be found in the `server` directory.
 * Frontend Client: Built using javascript, react, redux, and bootstrap. Code can be found in the `client` directory.
