@@ -1,3 +1,5 @@
+Gobo is largely divided into two parts: A web application and an analysis pipeline.
+
 # Web Application
 
 The application can be divided into two parts:
