@@ -13,3 +13,5 @@ Welcome to the technical Guide to Gobo. You'll find information about how to set
 * Tech Issues: ESLint, Mastodon for additive rules, config
 * How to: add/update icons
 * Update README
+* Feature flags
+* How to add a new page?
